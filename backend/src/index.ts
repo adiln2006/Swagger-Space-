@@ -61,6 +61,10 @@ app.use('/api', commentRoutes);
 app.use('/api', notificationRoutes);
 
 // Base route check
+app.get('/', (_req: Request, res: Response) => {
+  res.status(200).json({ status: 'healthy', service: 'SwaggerSpace Backend API', timestamp: new Date() });
+});
+
 app.get('/api/health', (_req: Request, res: Response) => {
   res.status(200).json({ status: 'healthy', timestamp: new Date() });
 });
