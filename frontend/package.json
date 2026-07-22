@@ -5,9 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
-    "build:ci": "npm run typecheck && vite build",
-    "typecheck": "tsc --noEmit",
+    "build": "tsc && vite build",
     "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
     "preview": "vite preview"
   },
@@ -37,8 +35,5 @@
     "typescript": "^5.2.2",
     "vite": "^5.3.1"
   }
-  ,
-  "engines": {
-    "node": "18.x"
-  }
+  
 }
